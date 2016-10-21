@@ -34,7 +34,7 @@ Open the NetBeans Preferences and Select the Miscellaneous Pane.  There should b
 > No default port for NetBeans has been specified, I suggest using 7790.  
 
 
-LogMX does not officially support NetBeans - I suggest using either the Eclipse or IntelliJ IDEA fields for now.  Either will work as long as the address/port match those configured in the NetBeans Plugin.
+Currently, LogMX does not officially support NetBeans - I suggest using either the Eclipse or IntelliJ IDEA fields for now.  Either will work as long as the address/port match those configured in the NetBeans Plugin.
 
 ![](https://github.com/GIngleby16/WikiImages/blob/master/Screenshot%202016-10-20%2023.49.45.png?raw=true) 
 
