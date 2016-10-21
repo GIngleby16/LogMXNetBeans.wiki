@@ -49,4 +49,4 @@ When viewing a stack trace (bottom of main window)
  
 ![](https://github.com/GIngleby16/WikiImages/blob/master/logmx_usage.png?raw=true)
 
-**> To function correctly the project that contains the source file must be open in the IDE (the actual source file does not have to be open).**
+# To function correctly the project that contains the source file must be open in the IDE (the actual source file does not have to be open).
