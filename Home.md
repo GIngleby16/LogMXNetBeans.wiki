@@ -37,3 +37,16 @@ Open the NetBeans Preferences and Select the Miscellaneous Pane.  There should b
 LogMX does not officially support NetBeans - I suggest using either the Eclipse or IntelliJ IDEA fields for now.  Either will work as long as the address/port match those configured in the NetBeans Plugin.
 
 ![](https://github.com/GIngleby16/WikiImages/blob/master/Screenshot%202016-10-20%2023.49.45.png?raw=true) 
+
+### Using the Plugin
+
+Once LogMX and your IDE are both configured correctly you can use the LogMX GotoSource feature.
+When viewing a stack trace (bottom of main window)
+
+* Move your muse over a stack trace line to display (inside a tooltip) the source preview for the hovered stack line.  The source code is retrieved from your NetBeans workspace.  
+
+* Click on a stack trace line to bring up your NetBeans IDE, displaying the file and line matching the clicked stack line.
+ 
+![](https://github.com/GIngleby16/WikiImages/blob/master/logmx_usage.png?raw=true)
+
+**> To function correctly the project that contains the source file must be open in the IDE (the actual source file does not have to be open).**
