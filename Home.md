@@ -17,20 +17,20 @@ Open the NetBeans Preferences and Select the Miscellaneous Pane.  There should b
 
 ![](https://github.com/GIngleby16/WikiImages/blob/master/Screenshot%202016-10-20%2023.36.55.png?raw=true)
 
-* Enable Plugin 
+**Enable Plugin **
 
-'Check to enable the plugin, it will listen on the specified address/port.   
-'Uncheck to disable the plugin without actually uninstalling it.  LogMX will not be able to view source-code'
+`Check to enable the plugin, it will listen on the specified address/port.   `
+`Uncheck to disable the plugin without actually uninstalling it.  LogMX will not be able to view source-code`
 
-* Listen on address
+**Listen on address**
 
-'This needs to match the address specified in LogMX.  Can be either a hostname or an IP address'
-'Usually set to "127.0.0.1" (IP v4), "::1" (IP v6), or "localhost" (IP v4/v6)'
+`This needs to match the address specified in LogMX.  Can be either a hostname or an IP address`
+`Usually set to "127.0.0.1" (IP v4), "::1" (IP v6), or "localhost" (IP v4/v6)`
 
-* List on port
+**Listen on port**
 
-'This needs to match the TCP port specified in LogMX'
-'No default port for NetBeans has been specified, I suggest using 7790'
+`This needs to match the TCP port specified in LogMX`
+`No default port for NetBeans has been specified, I suggest using 7790`
 
 LogMX does not officially support NetBeans - I suggest using either the Eclipse or IntelliJ IDEA fields for now.  
 Either will work as long as the address/port match those configured in the NetBeans Plugin.
