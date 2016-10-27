@@ -1,8 +1,10 @@
 ### 1.  Installing the Plug-In
 
-There is currently no officially published plugin.  
+You can download the plugin from here:
 
-To manually install, download the two required NBM files:
+[http://plugins.netbeans.org/plugin/69469/logmx-gotosource](http://plugins.netbeans.org/plugin/69469/logmx-gotosource)
+
+or directly from the repo:
 
 * <a href='https://github.com/GIngleby16/LogMXNetBeans/raw/master/net-ingleby-logmx-plugin.nbm'>net-ingleby-logmx-plugin.nbm</a>
 * <a href='https://github.com/GIngleby16/LogMXNetBeans/raw/master/net-ingleby-logmx.nbm'>net-ingleby-logmx.nbm</a>
